@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./assets/octohedron.gif" width="220" alt="Rotating octahedron">
+  <img width="240" height="240" alt="octahedron" src="https://github.com/user-attachments/assets/43c0ce0c-1d51-4e0c-a1c4-86e6b91cf95b" />
 
   # JOSEPH — THE OCTAHEDRON
 
