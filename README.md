@@ -56,8 +56,4 @@ My interests include software development, artificial intelligence, game develop
 
 ## 🚀 Featured Projects
 
-### MiniHelper
-
-**A simple and useful command-line utility written in Python.**
-
-<img src="./assets/minihelper-demo.gif" width
+**check the pinned projects**
